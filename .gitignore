@@ -1,0 +1,14 @@
+# Ignore Eclipse workspace metadata
+.metadata/
+
+# Ignore build output
+**/target/
+
+# Ignore Eclipse project settings (optional)
+**/.classpath
+**/.project
+**/.settings/
+
+# Ignore OS junk files
+.DS_Store
+Thumbs.db
